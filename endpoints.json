@@ -1,0 +1,34 @@
+{
+  "base_urls": {
+    "portal": "https://app-prd-portal-v4-api.azurewebsites.net/api",
+    "device": "https://device-configuration-api.meep.cloud/api",
+    "menu": "https://menu-api.meep.cloud/api",
+    "crm": "https://crm-api.meep.cloud/api",
+    "fidelity": "https://fidelity-api.meep.cloud/api",
+    "plans": "https://plans-api.meep.cloud/api",
+    "social": "https://social-api.meep.cloud/api",
+    "terminal": "https://terminal.meep.cloud"
+  },
+  "local_ids": {
+    "portal": "d27274a9-eb7a-855a-d8be-3a7404c9e85e",
+    "device": "25ac8961-cca1-2562-2bcf-4d0abee98a50"
+  },
+  "endpoints": {
+    "portal": {
+      "cardapio": {
+        "listar_categorias": "Catalog/categories",
+        "listar_produtos": "Produto/BuscarProdutosDoLocal",
+        "buscar_produto_keyword": "Catalog/products",
+        "atualizar_produto": "Catalog/product/{id}"
+      },
+      "dashboard": {
+        "notificacoes": "MensagemDashboard/Notificacao"
+      }
+    },
+    "device": {
+      "terminais": {
+        "solicitacoes_navigator": "terminal/navigatorSolicitations"
+      }
+    }
+  }
+}
